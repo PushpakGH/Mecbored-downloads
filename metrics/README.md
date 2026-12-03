@@ -1,6 +1,6 @@
 # Archived download and visitor history
 
-Last snapshot: 2026-12-03T07:41:47Z
+Last snapshot: 2026-12-03T07:44:59Z
 
 **Recorded package downloads: 11**
 
@@ -10,7 +10,7 @@ The first snapshot includes existing cumulative downloads. It cannot reconstruct
 
 ## Repository visitors
 
-Collected at 2026-12-03T07:41:47Z
+Not enabled: configure TRAFFIC_TOKEN with repository Administration: read.
 
 These are visits to this public repository, not app users. GitHub only supplies a rolling 14-day window; daily archival preserves dates already observed. Daily unique visitors must not be summed as all-time unique people.
 

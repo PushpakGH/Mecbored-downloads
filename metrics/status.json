@@ -1,7 +1,7 @@
 {
   "active_users": null,
   "download_total": 11,
-  "traffic_status": "Collected at 2026-12-03T07:41:47Z",
+  "traffic_status": "Not enabled: configure TRAFFIC_TOKEN with repository Administration: read.",
   "unique_installs": null,
-  "updated_at": "2026-12-03T07:41:47Z"
+  "updated_at": "2026-12-03T07:44:59Z"
 }
