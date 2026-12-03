@@ -15,6 +15,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
       - name: Test archive logic
         run: python3 -m unittest discover -s scripts -p 'test_metrics.py'
       - name: Collect aggregate statistics
