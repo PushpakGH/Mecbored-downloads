@@ -1,8 +1,8 @@
 # Archived download and visitor history
 
-Last snapshot: 2026-12-03T07:44:59Z
+Last snapshot: 2026-12-04T13:34:13Z
 
-**Recorded package downloads: 11**
+**Recorded package downloads: 22**
 
 Downloads are cumulative counts per ZIP asset, including earlier releases. They include repeat downloads and automated checks. They are not installs or active users.
 
