@@ -3,14 +3,14 @@
     "823634369": {
       "first_observed": "2026-12-03T07:40:41Z",
       "highest_download_count": 11,
-      "last_observed": "2026-12-17T07:24:07Z",
+      "last_observed": "2026-12-18T06:46:41Z",
       "name": "Mecbored-Windows-preview.zip",
       "release": "v0.1.0-preview"
     },
     "826117276": {
       "first_observed": "2026-12-03T07:44:59Z",
       "highest_download_count": 11,
-      "last_observed": "2026-12-17T07:24:07Z",
+      "last_observed": "2026-12-18T06:46:41Z",
       "name": "Mecbored-Windows-v0.2.0-preview.zip",
       "release": "v0.2.0-preview"
     }
@@ -76,6 +76,10 @@
     "2026-12-17": {
       "cumulative_downloads": 22,
       "observed_at": "2026-12-17T07:24:07Z"
+    },
+    "2026-12-18": {
+      "cumulative_downloads": 22,
+      "observed_at": "2026-12-18T06:46:41Z"
     }
   }
 }
